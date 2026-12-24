@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for students applying for a first internship. Two equal columns hold education, projects and clubs on the left, and a short "What I can do in 3 months" list, skills, languages and certificates on the right, with no work history needed. Soft khaki-olive dots and rules on white, and the header closes up neatly when the photo is hidden.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for students applying for a first internship.
+
+## Keywords
+
+Sapling resume template, Sapling resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
